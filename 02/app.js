@@ -1,5 +1,5 @@
 const linkElements = document.querySelectorAll('a');
-if(linkElements) {
+if(linkElements.length) {
   linkElements.forEach(el => {
     if(el.hasAttribute('data-url')) {
       const attrEl = el.getAttribute('data-url');
